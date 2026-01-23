@@ -202,7 +202,7 @@ inline void processCommand(String topic, String payload) {
     const char* action = doc["action"]; 
     bool state = (strcmp(action, "turn_on") == 0);
 
-    Serial.printf("⚡ CMD: %s -> %s\n", device, action);
+    Serial.printf("CMD: %s -> %s\n", device, action);
 
     if (strcmp(device, ID_FAN_BEDROOM) == 0) {
         fanState = state;
