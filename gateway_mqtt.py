@@ -47,12 +47,12 @@ LAST_DB_WRITE = {}
 DB_WRITE_INTERVAL = 3.0 
 
 # ================= 2. DATABASE =================
-print("⚡ [GATEWAY] Khởi động chế độ TURBO (Global Client)...")
+print("[GATEWAY] Khởi động chế độ TURBO (Global Client)...")
 try:
     mongo_client = pymongo.MongoClient(MONGO_URI)
     local_db = mongo_client[DB_NAME]
     local_db['sensor_readings'].create_index([("timestamp", pymongo.DESCENDING)])
-    print(f"✅ MongoDB OK")
+    print(f" MongoDB OK")
 except Exception as e: print(f"MongoDB Error: {e}")
 
 try:
@@ -60,7 +60,7 @@ try:
         cred = credentials.Certificate(SERVICE_ACCOUNT_KEY)
         firebase_admin.initialize_app(cred)
     db = firestore.client()
-    print("✅ Firebase OK")
+    print(" Firebase OK")
 except Exception as e: print(f" Firebase Error: {e}"); exit()
 
 # ================= 3. QUẢN LÝ WIFI =================
