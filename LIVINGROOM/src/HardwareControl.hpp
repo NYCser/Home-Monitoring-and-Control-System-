@@ -196,7 +196,7 @@ inline void loopHardware() {
         digitalWrite(PIN_LR_LED, lrLedState);
         preferences.begin("living_state", false); preferences.putBool("led", lrLedState); preferences.end();
         sendStatus(ID_LIGHT_LIVING, lrLedState);
-        Serial.printf("👤 [MANUAL] LED Button Pressed -> %s\n", lrLedState ? "ON" : "OFF");
+        Serial.printf("[MANUAL] LED Button Pressed -> %s\n", lrLedState ? "ON" : "OFF");
     }
     if (btnFan.isPressed()) {
         lrFanState = !lrFanState;
