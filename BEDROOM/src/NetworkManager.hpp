@@ -32,7 +32,7 @@ void setupNetwork(MsgCallback callback) {
     IPAddress subnet(255, 255, 255, 0);
 
     if (!WiFi.config(local_IP, gateway, subnet)) {
-        Serial.println("❌ Loi cau hinh IP Tinh!");
+        Serial.println("Loi cau hinh IP Tinh!");
     }
 
     // 3. Bắt đầu kết nối
@@ -95,7 +95,7 @@ inline void maintainConnection() {
 
             // Thử nối MQTT
             String clientId = String(DEVICE_NODE_ID) + "_" + String(random(0xffff), HEX);
-            Serial.print("🔌 Connecting to MQTT Broker (" + String(MQTT_SERVER) + ")... ");
+            Serial.print("Connecting to MQTT Broker (" + String(MQTT_SERVER) + ")... ");
             
             if (client.connect(clientId.c_str())) {
                 Serial.println(" Broker Connected!");
