@@ -44,7 +44,7 @@ Cloud Layer: Firebase Firestore lưu trữ dữ liệu thời gian thực và đ
 
 📂 Cấu trúc dự án
 
-Plaintext
+
 ├── firmware/              # Mã nguồn cho các node ESP32 (C++/Arduino)
 
 │   ├── living_room/       # Node phòng khách (Xác thực vân tay, RFID)
