@@ -43,13 +43,20 @@ Cloud Layer: Firebase Firestore lưu trữ dữ liệu thời gian thực và đ
 
 
 📂 Cấu trúc dự án
+
 Plaintext
 ├── firmware/              # Mã nguồn cho các node ESP32 (C++/Arduino)
+
 │   ├── living_room/       # Node phòng khách (Xác thực vân tay, RFID)
+
 │   ├── bed_room/          # Node phòng ngủ (Chất lượng không khí)
+
 │   └── kitchen/           # Node phòng bếp (Cảnh báo an toàn)
+
 ├── gateway/               # Logic điều phối trên Raspberry Pi (Python)
+
 ├── web-app/               # Giao diện quản lý (HTML/CSS/JS)
+
 └── mobile-app/            # App Android/iOS (Capacitor)
 
 Hướng dẫn cài đặt nhanh
