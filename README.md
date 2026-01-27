@@ -1,8 +1,10 @@
 # Home-Monitoring-and-Control-System-
 Dự án thiết kế và triển khai hệ thống nhà thông minh dựa trên mô hình kiến trúc Hybrid kết hợp giữa mạng cục bộ (Master-Slave) và điện toán đám mây (Cloud). Hệ thống cho phép giám sát môi trường và điều khiển thiết bị gia dụng theo thời gian thực với độ trễ thấp và tính bảo mật cao.
+
 link youtube :  https://youtu.be/3avgZWzyWSM
 
 link báo cáo : https://drive.google.com/file/d/12MzW__O_mpjKj-cyMSKPOkyj4wc5ZLt3/view?usp=sharing
+
 Tính năng nổi bật
 
 Mô hình Hybrid linh hoạt: Kết hợp Raspberry Pi làm Gateway trung tâm và các node ESP32 phân tán.
