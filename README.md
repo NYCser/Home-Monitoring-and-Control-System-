@@ -5,6 +5,8 @@ link youtube :  https://youtu.be/3avgZWzyWSM
 
 link báo cáo : https://drive.google.com/file/d/12MzW__O_mpjKj-cyMSKPOkyj4wc5ZLt3/view?usp=sharing
 
+<img width="1637" height="858" alt="image" src="https://github.com/user-attachments/assets/e33b3642-9a99-4f20-bb7e-7231c8bc4aac" />
+
 Tính năng nổi bật
 
 Mô hình Hybrid linh hoạt: Kết hợp Raspberry Pi làm Gateway trung tâm và các node ESP32 phân tán.
